@@ -1,66 +1,59 @@
-# Bot Solar — San Rafael ☀️
+# Bot Solar — Andes Solar ☀️
 
-Bot de Telegram para pronóstico meteorológico del Parque Solar San Rafael.
-Envía reporte diario automático a las 07:00 AM (Santiago) y responde al comando `/pronostico`.
+Bot de Telegram + Dashboard Web para monitoreo de 8 plantas solares.
+Conecta GPM Plus API (datos reales) + Open-Meteo (pronóstico meteorológico).
 
-## Comandos
+## Comandos Telegram
 
 | Comando | Descripción |
 |---|---|
-| `/start` | Mensaje de bienvenida |
-| `/pronostico` | Pronóstico solar 7 días en el momento |
+| `/start` | Lista de comandos |
+| `/pronostico` | Reporte San Rafael (planta por defecto) |
+| `/planta [clave]` | Reporte de cualquier planta |
+| `/portafolio` | Resumen de las 8 plantas |
+| `/plantas` | Listar plantas disponibles |
+| `/config` | Ver configuración |
+| `/setconfig <param> <valor>` | Modificar parámetros |
+| `/csv` | URLs CSV para Power BI |
 
-## Variables de entorno
+## Dashboard Web
 
-Configura estas variables en Railway (nunca en el código):
+Accede en `https://tu-proyecto.railway.app`
 
-```
-TELEGRAM_TOKEN=tu_token_de_botfather
-TELEGRAM_CHAT_ID=-5206534477
-```
+Vistas: Portafolio · Planta · Meteorología · Exportar CSV
 
-## Deploy en Railway
-
-1. Sube este repo a GitHub
-2. En Railway: New Project → Deploy from GitHub repo
-3. Agrega las variables de entorno en Settings → Variables
-4. Railway detecta el Procfile y despliega automáticamente
-
-## Estructura
+## Variables de entorno (Railway)
 
 ```
-main.py        — Bot principal + scheduler 07:00 AM
-meteo.py       — Llamada a Open-Meteo API
-formatter.py   — Formato del mensaje Telegram
-requirements.txt
-Procfile       — Configuración Railway
-.env.example   — Variables de entorno (referencia)
+TELEGRAM_TOKEN          = tu_token_botfather
+TELEGRAM_CHAT_ID        = -5206534477
+GPM_USER                = gcalderon
+GPM_PASSWORD            = tu_password_gpm
+PORT                    = 8080
+RAILWAY_PUBLIC_DOMAIN   = tu-proyecto.railway.app
 ```
 
-## Datos meteorológicos
+## Endpoints API
 
-Fuente: [Open-Meteo](https://open-meteo.com/) — gratuito, sin API key.
-Variables: GHI, DNI, irradiancia difusa, temperatura, nubosidad, precipitación.
+| URL | Descripción |
+|---|---|
+| `/` | Dashboard web |
+| `/api/portafolio` | JSON resumen portafolio |
+| `/api/meteo/{planta}` | JSON pronóstico planta |
+| `/api/plantas` | JSON lista de plantas |
+| `/csv/horario` | CSV horario Power BI |
+| `/csv/diario` | CSV diario Power BI |
+| `/health` | Estado del servicio |
 
-## Agregar más parques
+## Plantas configuradas
 
-En `main.py`, agrega entradas al diccionario `PLANTAS`:
-
-```python
-PLANTAS = {
-    "san_rafael": {
-        "nombre": "San Rafael",
-        "lat": -35.335122,
-        "lon": -71.594544,
-        "cap_kwp": 6000,
-        "pr": 0.77,
-    },
-    "chepica": {
-        "nombre": "Chepica I",
-        "lat": -34.123,
-        "lon": -71.456,
-        "cap_kwp": 4500,
-        "pr": 0.75,
-    }
-}
-```
+| Clave | Nombre | kWp |
+|---|---|---|
+| alicahue | Alicahue | 3.363 |
+| chepica | Chepica | 6.000 |
+| condor_pelvin | Condor Pelvin | 3.000 |
+| la_chimba_bis | La Chimba Bis | 3.000 |
+| la_ligua | La Ligua | 7.514 |
+| petorca | Petorca | 3.000 |
+| san_rafael | San Rafael | 2.986 |
+| santa_adriana | Santa Adriana | 2.986 |
