@@ -1,0 +1,623 @@
+{
+  "gpm_base_url": "https://webapiandessolar.horizon.greenpowermonitor.com",
+  "generado": "2026-03-25T13:14:20.690373",
+  "plantas": {
+    "alicahue": {
+      "plant_id": 2,
+      "nombre": "Alicahue",
+      "lat": -32.4170989990234,
+      "lon": -70.9003982543945,
+      "cap_kwp": 3363.0,
+      "cap_kw": 3110.0,
+      "altitud_m": 385.0,
+      "pr_objetivo": 77.0,
+      "disp_objetivo": 99.0,
+      "tiene_datos": true,
+      "elementos": {
+        "Estación meteorológica": {
+          "id": 9,
+          "name": "Estación Meteo"
+        },
+        "Contador/Medidor": {
+          "id": 11,
+          "name": "Meter"
+        },
+        "Budgets": {
+          "id": 28,
+          "name": "Budgets"
+        },
+        "Total": {
+          "id": 29,
+          "name": "Total"
+        }
+      },
+      "datasources": {
+        "energia": {
+          "id": 195,
+          "nombre": "ENERGIA ACTIVA IMPORTADA",
+          "unidad": "kWh"
+        },
+        "potencia": {
+          "id": 199,
+          "nombre": "POTENCIA ACTIVA",
+          "unidad": "kW"
+        },
+        "insolacion": {
+          "id": 3625,
+          "nombre": "Insolación de Planta Estimada",
+          "unidad": "kWh/m2"
+        },
+        "pr": {
+          "id": 3810,
+          "nombre": "PR Total Contador",
+          "unidad": "%"
+        },
+        "disponibilidad": {
+          "id": 3818,
+          "nombre": "Disponibilidad Total Inversor",
+          "unidad": "%"
+        }
+      }
+    },
+    "chepica": {
+      "plant_id": 7,
+      "nombre": "Chepica",
+      "lat": -34.7261885686585,
+      "lon": -71.2731170654298,
+      "cap_kwp": 6000.0,
+      "cap_kw": 6000.0,
+      "altitud_m": 203.0,
+      "pr_objetivo": 77.0,
+      "disp_objetivo": 99.0,
+      "tiene_datos": true,
+      "elementos": {
+        "Contador/Medidor": {
+          "id": 1133,
+          "name": "Medidor POI 2"
+        },
+        "Piranómetro": {
+          "id": 1172,
+          "name": "Piranómetro POA 2 S4"
+        },
+        "Budgets": {
+          "id": 1173,
+          "name": "Budgets"
+        },
+        "Total": {
+          "id": 1174,
+          "name": "Total"
+        },
+        "Sensor Temperatura": {
+          "id": 1971,
+          "name": "Ambient Temperature M2"
+        }
+      },
+      "datasources": {
+        "energia": {
+          "id": 18874,
+          "nombre": "EXPORTED ACTIVE ENERGY",
+          "unidad": "kWh"
+        },
+        "potencia": {
+          "id": 18879,
+          "nombre": "POTENCIA ACTIVA",
+          "unidad": "kW"
+        },
+        "poa": {
+          "id": 18992,
+          "nombre": "IRRADIANCIA COMPENSADA EN Tª",
+          "unidad": "W/m2"
+        },
+        "insolacion": {
+          "id": 19699,
+          "nombre": "Insolación de Planta Estimada",
+          "unidad": "kWh/m2"
+        },
+        "pr": {
+          "id": 19922,
+          "nombre": "PR de Planta",
+          "unidad": "%"
+        },
+        "disponibilidad": {
+          "id": 19930,
+          "nombre": "Disponibilidad Total Inversores",
+          "unidad": "%"
+        },
+        "temp_modulo": {
+          "id": 34447,
+          "nombre": "TEMPERATURA MODULO (SENSOR 1)",
+          "unidad": "ºC"
+        }
+      }
+    },
+    "condor_pelvin": {
+      "plant_id": 5,
+      "nombre": "Condor Pelvin",
+      "lat": -33.6212997436523,
+      "lon": -70.9275970458984,
+      "cap_kwp": 3000.0,
+      "cap_kw": 3000.0,
+      "altitud_m": 0,
+      "pr_objetivo": 77.0,
+      "disp_objetivo": 99.0,
+      "tiene_datos": true,
+      "elementos": {
+        "Piranómetro": {
+          "id": 199,
+          "name": "Pyranometer - WS"
+        },
+        "Estación meteorológica": {
+          "id": 197,
+          "name": "Temperature Sensors - WS"
+        },
+        "Contador/Medidor": {
+          "id": 201,
+          "name": "Meter"
+        },
+        "Budgets": {
+          "id": 216,
+          "name": "Budget"
+        },
+        "Total": {
+          "id": 217,
+          "name": "Total"
+        }
+      },
+      "datasources": {
+        "poa": {
+          "id": 5299,
+          "nombre": "IRRADIANCIA COMPENSADA EN Tª",
+          "unidad": "W/m2"
+        },
+        "temp_ambiente": {
+          "id": 7550,
+          "nombre": "TEMPERATURA AMBIENTE",
+          "unidad": "ºC"
+        },
+        "energia": {
+          "id": 5667,
+          "nombre": "EXPORTED ACTIVE ENERGY",
+          "unidad": "kWh"
+        },
+        "potencia": {
+          "id": 5672,
+          "nombre": "POTENCIA ACTIVA",
+          "unidad": "kW"
+        },
+        "energia_obj": {
+          "id": 7542,
+          "nombre": "Energia Estimada",
+          "unidad": "kWh"
+        },
+        "pr_obj": {
+          "id": 7543,
+          "nombre": "PR Estimado",
+          "unidad": "%"
+        },
+        "disp_obj": {
+          "id": 7545,
+          "nombre": "Disponibilidad Estimada",
+          "unidad": "%"
+        },
+        "insolacion": {
+          "id": 7544,
+          "nombre": "Insolación Estimada",
+          "unidad": "kWh/m2"
+        },
+        "pr": {
+          "id": 11077,
+          "nombre": "PR Total Planta",
+          "unidad": "%"
+        },
+        "disponibilidad": {
+          "id": 8360,
+          "nombre": "Disponibilidad Total Strings",
+          "unidad": "%"
+        }
+      }
+    },
+    "la_chimba_bis": {
+      "plant_id": 4,
+      "nombre": "La Chimba Bis",
+      "lat": -30.6525840759277,
+      "lon": -71.2367477416992,
+      "cap_kwp": 3000.0,
+      "cap_kw": 3000.0,
+      "altitud_m": 0,
+      "pr_objetivo": 77.0,
+      "disp_objetivo": 99.0,
+      "tiene_datos": true,
+      "elementos": {
+        "Piranómetro": {
+          "id": 80,
+          "name": "Piranómetro Inclinado 1 (Mesa 7)"
+        },
+        "Sensor Temperatura": {
+          "id": 124,
+          "name": "Sensor Temperatura Panel 2"
+        },
+        "Contador/Medidor": {
+          "id": 119,
+          "name": "ION 7400"
+        },
+        "Total": {
+          "id": 130,
+          "name": "Total"
+        },
+        "Budgets": {
+          "id": 131,
+          "name": "Budgets"
+        }
+      },
+      "datasources": {
+        "poa": {
+          "id": 1440,
+          "nombre": "IRRADIANCIA COMPENSADA EN Tª",
+          "unidad": "W/m2"
+        },
+        "insolacion": {
+          "id": 3108,
+          "nombre": "Insolación",
+          "unidad": "kWh/m2"
+        },
+        "energia": {
+          "id": 2979,
+          "nombre": "ENERGIA ACTIVA EXPORTADA",
+          "unidad": "kWh"
+        },
+        "potencia": {
+          "id": 2985,
+          "nombre": "POTENCIA ACTIVA",
+          "unidad": "kW"
+        },
+        "temp_modulo": {
+          "id": 1537,
+          "nombre": "TEMPERATURA PANEL (SENSOR 1)",
+          "unidad": "ºC"
+        },
+        "pr": {
+          "id": 3566,
+          "nombre": "PR Total Contador",
+          "unidad": "%"
+        },
+        "disponibilidad": {
+          "id": 3560,
+          "nombre": "Disponibilidad Total Inversor",
+          "unidad": "%"
+        }
+      }
+    },
+    "la_ligua": {
+      "plant_id": 9,
+      "nombre": "La Ligua",
+      "lat": -32.48379898,
+      "lon": -71.25229645,
+      "cap_kwp": 7513.74,
+      "cap_kw": 5760.0,
+      "altitud_m": 59.0,
+      "pr_objetivo": 77.0,
+      "disp_objetivo": 99.0,
+      "tiene_datos": true,
+      "elementos": {
+        "Estación meteorológica": {
+          "id": 2387,
+          "name": "Sensor Temp 1 Zona Norte"
+        },
+        "Contador/Medidor": {
+          "id": 2391,
+          "name": "Medidor"
+        },
+        "Budgets": {
+          "id": 2545,
+          "name": "Budgets"
+        },
+        "Total": {
+          "id": 2546,
+          "name": "Total"
+        }
+      },
+      "datasources": {
+        "temp_ambiente": {
+          "id": 40573,
+          "nombre": "TEMPERATURA AIRE",
+          "unidad": "ºC"
+        },
+        "energia": {
+          "id": 40832,
+          "nombre": "ENERGIA ACTIVA EXPORTADA",
+          "unidad": "kWh"
+        },
+        "potencia": {
+          "id": 40838,
+          "nombre": "POTENCIA ACTIVA",
+          "unidad": "kW"
+        },
+        "energia_obj": {
+          "id": 45596,
+          "nombre": "Plant Energy Budget",
+          "unidad": "kWh"
+        },
+        "pr_obj": {
+          "id": 45598,
+          "nombre": "Plant PR Budget",
+          "unidad": "%"
+        },
+        "disp_obj": {
+          "id": 45595,
+          "nombre": "Plant Availability Budget",
+          "unidad": "%"
+        },
+        "pr": {
+          "id": 50499,
+          "nombre": "Total Meter PR",
+          "unidad": "%"
+        },
+        "disponibilidad": {
+          "id": 50509,
+          "nombre": "Total Inverter Availability",
+          "unidad": "%"
+        }
+      }
+    },
+    "petorca": {
+      "plant_id": 6,
+      "nombre": "Petorca",
+      "lat": -32.27170181,
+      "lon": -70.95580292,
+      "cap_kwp": 3000.0,
+      "cap_kw": 3000.0,
+      "altitud_m": 1.0,
+      "pr_objetivo": 77.0,
+      "disp_objetivo": 99.0,
+      "tiene_datos": true,
+      "elementos": {
+        "Budgets": {
+          "id": 609,
+          "name": "Estimaciones"
+        },
+        "Total": {
+          "id": 610,
+          "name": "Total"
+        },
+        "Piranómetro": {
+          "id": 645,
+          "name": "Albedometro inclinado inferior 2"
+        },
+        "Estación meteorológica": {
+          "id": 631,
+          "name": "Estación Meteorológica"
+        },
+        "Contador/Medidor": {
+          "id": 634,
+          "name": "Contador ION"
+        },
+        "Sensor Temperatura": {
+          "id": 646,
+          "name": "Panel Temperature CT2"
+        }
+      },
+      "datasources": {
+        "energia_obj": {
+          "id": 12977,
+          "nombre": "Energía Estimada Planta",
+          "unidad": "kWh"
+        },
+        "pr_obj": {
+          "id": 12979,
+          "nombre": "PR Estimado Planta",
+          "unidad": "%"
+        },
+        "disp_obj": {
+          "id": 12976,
+          "nombre": "Disponibilidad Estimada Planta",
+          "unidad": "%"
+        },
+        "insolacion": {
+          "id": 12978,
+          "nombre": "Insolación Estimada Planta",
+          "unidad": "kWh/m2"
+        },
+        "potencia": {
+          "id": 14063,
+          "nombre": "Potencia Planta",
+          "unidad": "kW"
+        },
+        "pr": {
+          "id": 14386,
+          "nombre": "PR Planta",
+          "unidad": "%"
+        },
+        "disponibilidad": {
+          "id": 14396,
+          "nombre": "Disponibilidad Planta",
+          "unidad": "%"
+        },
+        "poa": {
+          "id": 12488,
+          "nombre": "IRRADIANCIA COMPENSADA EN Tª",
+          "unidad": "W/m2"
+        },
+        "temp_ambiente": {
+          "id": 12598,
+          "nombre": "TEMPERATURA AIRE",
+          "unidad": "ºC"
+        },
+        "energia": {
+          "id": 12673,
+          "nombre": "ENERGIA ACTIVA EXPORTADA",
+          "unidad": "kWh"
+        },
+        "temp_modulo": {
+          "id": 12814,
+          "nombre": "TEMPERATURA PANEL (SENSOR 1)",
+          "unidad": "ºC"
+        }
+      }
+    },
+    "san_rafael": {
+      "plant_id": 8,
+      "nombre": "San Rafael",
+      "lat": -32.82910156,
+      "lon": -70.60289764,
+      "cap_kwp": 2985.84,
+      "cap_kw": 3000.0,
+      "altitud_m": 160.0,
+      "pr_objetivo": 77.0,
+      "disp_objetivo": 99.0,
+      "tiene_datos": true,
+      "elementos": {
+        "Contador/Medidor": {
+          "id": 2068,
+          "name": "Medidor"
+        },
+        "Piranómetro": {
+          "id": 2080,
+          "name": "Piranometro Horizontal"
+        },
+        "Estación meteorológica": {
+          "id": 2081,
+          "name": "Lufft"
+        },
+        "Sensor Temperatura": {
+          "id": 2082,
+          "name": "Temperatura Modulo"
+        },
+        "Budgets": {
+          "id": 2084,
+          "name": "Budgets"
+        },
+        "Total": {
+          "id": 2085,
+          "name": "Total"
+        }
+      },
+      "datasources": {
+        "energia": {
+          "id": 37281,
+          "nombre": "ENERGIA ACTIVA IMPORTADA",
+          "unidad": "kWh"
+        },
+        "potencia": {
+          "id": 37287,
+          "nombre": "POTENCIA ACTIVA",
+          "unidad": "kW"
+        },
+        "poa": {
+          "id": 37516,
+          "nombre": "IRRADIANCIA COMPENSADA EN Tª",
+          "unidad": "W/m2"
+        },
+        "insolacion": {
+          "id": 37780,
+          "nombre": "Insolación",
+          "unidad": "kWh/m2"
+        },
+        "temp_ambiente": {
+          "id": 37669,
+          "nombre": "TEMPERATURA AIRE",
+          "unidad": "ºC"
+        },
+        "energia_obj": {
+          "id": 37776,
+          "nombre": "Energía Estimada Planta",
+          "unidad": "kWh"
+        },
+        "pr_obj": {
+          "id": 37778,
+          "nombre": "PR Estimado Planta",
+          "unidad": "%"
+        },
+        "disp_obj": {
+          "id": 37775,
+          "nombre": "Disponibilidad Estimada Planta",
+          "unidad": "%"
+        },
+        "pr": {
+          "id": 40176,
+          "nombre": "Total Meter PR",
+          "unidad": "%"
+        },
+        "disponibilidad": {
+          "id": 40186,
+          "nombre": "Total Inverter Availability",
+          "unidad": "%"
+        }
+      }
+    },
+    "santa_adriana": {
+      "plant_id": 3,
+      "nombre": "Santa Adriana",
+      "lat": -33.6927808274749,
+      "lon": -70.9708642959596,
+      "cap_kwp": 2985.84,
+      "cap_kw": 2550.0,
+      "altitud_m": 0,
+      "pr_objetivo": 77.0,
+      "disp_objetivo": 99.0,
+      "tiene_datos": true,
+      "elementos": {
+        "Contador/Medidor": {
+          "id": 47,
+          "name": "Meter"
+        },
+        "Sensor Temperatura": {
+          "id": 50,
+          "name": "Sonda Temperatura"
+        },
+        "Estación meteorológica": {
+          "id": 54,
+          "name": "Célula Calibrada 1"
+        },
+        "Piranómetro": {
+          "id": 53,
+          "name": "Piranómetro"
+        },
+        "Total": {
+          "id": 55,
+          "name": "Total"
+        },
+        "Budgets": {
+          "id": 73,
+          "name": "Budgets"
+        }
+      },
+      "datasources": {
+        "energia": {
+          "id": 986,
+          "nombre": "ENERGIA ACTIVA IMPORTADA",
+          "unidad": "kWh"
+        },
+        "potencia": {
+          "id": 990,
+          "nombre": "POTENCIA ACTIVA",
+          "unidad": "kW"
+        },
+        "temp_ambiente": {
+          "id": 1085,
+          "nombre": "TEMPERATURA AMBIENTE (SENSOR 1)",
+          "unidad": "ºC"
+        },
+        "poa": {
+          "id": 1108,
+          "nombre": "IRRADIANCIA COMPENSADA EN Tª",
+          "unidad": "W/m2"
+        },
+        "insolacion": {
+          "id": 1327,
+          "nombre": "Insolación",
+          "unidad": "kWh/m2"
+        },
+        "pr": {
+          "id": 1312,
+          "nombre": "PR Total Contador",
+          "unidad": "%"
+        },
+        "disponibilidad": {
+          "id": 1308,
+          "nombre": "Disponibilidad Total Inversor",
+          "unidad": "%"
+        }
+      }
+    }
+  }
+}
